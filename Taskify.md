@@ -1,6 +1,6 @@
 # 일정
 * 1/25 (목) ~ 2/14 (수)
-* 발표 : 2/13(화)
+* 발표 : 2/13(화) 오전 10시 ~ 11시 30분 &  오후 2시 ~ 3시 30분
 # 관련 문서
 * [Notion](https://codeit.notion.site/Taskify-658077f3bb1e425097bfbf0c2f02c816)
 * [Figma 시안](https://www.figma.com/file/duRdnTqTeenOrKYOX1Byk6/%ED%95%A0%EC%9D%BC%EA%B4%80%EB%A6%AC%5BBBB%5D?type=design&node-id=133-4987&mode=design&t=yJjX7wRXCduNg43Z-0)
