@@ -1,4 +1,7 @@
 # Code Convention
+- 함수 컨벤션
+  1. 컴포넌트는 함수 선언문으로 작성
+  2. 그 외에는 화살표 함수로 작성
 
 # Commit Convention
 - 제목과 본문을 빈 행으로 분리
