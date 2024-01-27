@@ -6,6 +6,7 @@
 - export rule?
 
 # Commit Convention
+- push 할 때 lable, id, issue번호를 기재하기
 - 제목과 본문을 빈 행으로 분리
   - 제목: [type]: 작업 사항 서술
   - 본문: 자세한 작업/변경 사항 서술  
