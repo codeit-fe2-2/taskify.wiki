@@ -6,7 +6,7 @@
 - export rule?
 
 # Branch naming rule
-- [label]/[github id]/[issue number]
+[label]/[github id]/[issue number]
 
 ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
 
