@@ -5,6 +5,10 @@
 - 절대 경로로 통일
 - export rule?
 
+# Branch naming rule
+- [label]/[github id]/[issue number]
+ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
+
 # Commit Convention
 - push 할 때 lable, id, issue번호를 기재하기
 - 제목과 본문을 빈 행으로 분리
