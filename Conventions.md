@@ -23,3 +23,8 @@ ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
   - design: 사용자 UI 디자인 변경 (CSS 등)
   - refactor: 코드 리팩토링(기능 변경이 없어야 함)
   - chore: 빌드 업무 수정, 패키지 매니저 수정 (gitignore 등)
+
+# Team Data
+- 테스트 계정
+  > email: test@codeit.com <br>
+  > password: codeit123
