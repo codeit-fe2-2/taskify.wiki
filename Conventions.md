@@ -3,7 +3,9 @@
   1. 컴포넌트는 함수 선언문으로 작성
   2. 그 외에는 화살표 함수로 작성
 - 절대 경로로 통일
-- export rule?
+
+# Export Rule
+- 한 파일에 하나의 export
 
 # Branch naming rule
 [label]/[github id]/[issue number]
