@@ -28,3 +28,16 @@ ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
 - 테스트 계정
   > email: test@codeit.com <br>
   > password: codeit123
+  > ```json
+  > {
+  >   "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NjI0LCJ0ZWFtSWQiOiIyLTIiLCJpYXQiOjE3MDY1MjE5MzUsImlzcyI6InNwLXRhc2tpZnkifQ.j2tmpS-hY91yrC3ZcPdfOTMtS0HsREzKVy37ceW715k",
+  >   "user": {
+  >     "id": 624,
+  >     "email": "test@codeit.com",
+  >     "nickname": "이팀맨",
+  >     "profileImageUrl": null,
+  >     "createdAt": "2024-01-27T16:58:07.479Z",
+  >     "updatedAt": "2024-01-27T16:58:07.479Z"
+  >   }
+  > }
+  > ```
