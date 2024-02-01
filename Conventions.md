@@ -28,6 +28,7 @@ ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
 
 # Team Data
 ## 테스트 계정
+* accessToken은 매번 로그인해서 재할당 받아야 합니다.
   > email: test@codeit.com <br>
   > password: codeit123
   > ```json
