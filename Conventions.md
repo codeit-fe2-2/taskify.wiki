@@ -61,7 +61,7 @@ ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
   > }
   > ```
 
-> email: ejsung91@naver.com <br>
+  > email: ejsung91@naver.com <br>
   > password: eunjiyaeunjiya
   > ```json
   > {
