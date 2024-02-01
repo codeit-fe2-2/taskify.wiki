@@ -27,7 +27,7 @@ ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
   - chore: 빌드 업무 수정, 패키지 매니저 수정 (gitignore 등)
 
 # Team Data
-## 테스트 계정
+## Test Account
 * accessToken은 매번 로그인해서 재할당 받아야 합니다.
   > email: test@codeit.com <br>
   > password: codeit123
