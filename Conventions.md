@@ -60,3 +60,21 @@ ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
   >   }
   > }
   > ```
+
+> email: ejsung91@naver.com <br>
+  > password: eunjiyaeunjiya
+  > ```json
+  > {
+  >   "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NzY1LCJ0ZWFtSWQiOiIyLTIiLCJpYXQiOjE3MDY3NzEyOTUsImlzcyI6InNwLXRhc2tpZnkifQ.BBktVYiHkaeZoTsc5Pcr0RG7YBVmFJ5cgY4y-InvY74",
+  >   "user": {
+  >     "id": 765,
+  >     "email": "ejsung91@naver.com",
+  >     "nickname": "eunjiya",
+  >     "profileImageUrl": null,
+  >     "createdAt": "2024-02-01T16:08:03.067Z",
+  >     "updatedAt": "2024-02-01T16:08:03.067Z"
+  >   }
+  > }
+  > ```
+
+
