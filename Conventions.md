@@ -53,7 +53,7 @@ ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
   >   "user": {
   >     "id": 715,
   >     "email": "seoyoung@test.com",
-  >     "nickname": "이서영2",
+  >     "nickname": "이서영",
   >     "profileImageUrl": "https://sprint-fe-project.s3.ap-northeast-2.amazonaws.com/taskify/profile_image/2-2_715_1706699412760.png",
   >     "createdAt": "2024-01-31T20:01:12.081Z",
   >     "updatedAt": "2024-01-31T20:11:47.286Z"
