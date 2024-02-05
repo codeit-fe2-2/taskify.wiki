@@ -76,5 +76,20 @@ ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
   >   }
   > }
   > ```
+  > email: seoyoung2@test.com
+  > password: seoyoung2
+  > ```json
+  > {
+  >   "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6OTAzLCJ0ZWFtSWQiOiIyLTIiLCJpYXQiOjE3MDcwOTcwMTIsImlzcyI6InNwLXRhc2tpZnkifQ.0xe1ZNWvZVrgQHKtW3laRpzL5Iybq95Mi3XNcUde0ys",
+  >   "user": {
+  >     "id": 903,
+  >     "email": "seoyoung2@test.com",
+  >     "nickname": "이서영2",
+  >     "profileImageUrl": null,
+  >     "createdAt": "2024-02-05T10:36:21.039Z",
+  >     "updatedAt": "2024-02-05T10:36:21.039Z"
+  >   }
+  > }
+  > ```
 
 
