@@ -49,7 +49,7 @@ ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
   > password: seoyoung
   > ```json
   > {
-  >   "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NjI0LCJ0ZWFtSWQiOiIyLTIiLCJpYXQiOjE3MDY1MjE5MzUsImlzcyI6InNwLXRhc2tpZnkifQ.j2tmpS-hY91yrC3ZcPdfOTMtS0HsREzKVy37ceW715k",
+  >   "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NzE1LCJ0ZWFtSWQiOiIyLTIiLCJpYXQiOjE3MDcwOTc1NDEsImlzcyI6InNwLXRhc2tpZnkifQ.FmotVCLlY3qUepjbPyb5gkbeybNr8W69Mnimuqwfk6c",
   >   "user": {
   >     "id": 715,
   >     "email": "seoyoung@test.com",
