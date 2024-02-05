@@ -76,7 +76,7 @@ ex) feature/ckswnskfk/15, bugfix/ckswnskfk/76
   >   }
   > }
   > ```
-  > email: seoyoung2@test.com
+  > email: seoyoung2@test.com<br>
   > password: seoyoung2
   > ```json
   > {
